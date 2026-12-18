@@ -1,0 +1,102 @@
+[
+  {
+    "id": "mano",
+    "name": "紅寶王",
+    "level": 20,
+    "hp": 2000,
+    "xp": 120,
+    "min": 45,
+    "max": 45,
+    "image": "/mano.png"
+  },
+  {
+    "id": "stumpy",
+    "name": "樹妖王",
+    "level": 35,
+    "hp": 7000,
+    "xp": 405,
+    "min": 45,
+    "max": 45,
+    "image": "/stumpy.png"
+  },
+  {
+    "id": "dyle",
+    "name": "巨居蟹",
+    "level": 55,
+    "hp": 25000,
+    "xp": 1210,
+    "min": 45,
+    "max": 45,
+    "image": "/dyle.png"
+  },
+  {
+    "id": "zombie",
+    "name": "殭屍猴王",
+    "level": 50,
+    "hp": 9800,
+    "xp": 410,
+    "min": 45,
+    "max": 45,
+    "image": "/zombie.png"
+  },
+  {
+    "id": "mushmom",
+    "name": "蘑菇王",
+    "level": 60,
+    "hp": 20000,
+    "xp": 1200,
+    "min": 40,
+    "max": 60,
+    "image": "/mushmom.png"
+  },
+  {
+    "id": "zmm",
+    "name": "殭屍蘑菇王",
+    "level": 65,
+    "hp": 35000,
+    "xp": 1500,
+    "min": 40,
+    "max": 60,
+    "image": "/zmm.png"
+  },
+  {
+    "id": "croco",
+    "name": "沼澤巨鱷",
+    "level": 65,
+    "hp": 31000,
+    "xp": 810,
+    "min": 45,
+    "max": 45,
+    "image": "/croco.png"
+  },
+  {
+    "id": "balrog",
+    "name": "巴洛古",
+    "level": 80,
+    "hp": 50000,
+    "xp": 2000,
+    "min": 240,
+    "max": 360,
+    "image": "/balrog.png"
+  },
+  {
+    "id": "eliza",
+    "name": "艾利傑",
+    "level": 83,
+    "hp": 87000,
+    "xp": 2800,
+    "min": 45,
+    "max": 45,
+    "image": "/eliza.png"
+  },
+  {
+    "id": "yeti",
+    "name": "雪毛怪人",
+    "level": 90,
+    "hp": 120000,
+    "xp": 5200,
+    "min": 60,
+    "max": 90,
+    "image": "/yeti.png"
+  }
+]

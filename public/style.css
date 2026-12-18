@@ -1,0 +1,383 @@
+:root{color-scheme:dark;--bg:#0b1421;--panel:#17283d;--line:#31465d;--text:#e8f1fb;--muted:#91a6be;--blue:#67b9e6;--pink:#e7a5c9}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 'Microsoft JhengHei',system-ui,sans-serif}button,input{font:inherit}button{background:#2c4863;color:#f2f8ff;border:1px solid #42617c;border-radius:8px;padding:8px 12px;cursor:pointer}button:hover{filter:brightness(1.16)}button:disabled{opacity:.45;cursor:default}input{background:#0e1e30;color:white;border:1px solid #45617c;border-radius:7px;padding:8px;min-width:0}h2,h3,p{margin:0}h3{font-size:16px}small,.eyebrow{font-size:11px;color:var(--muted)}.top{padding:12px 20px;background:#132337;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.brand{display:flex;gap:10px;align-items:center;font-size:27px}.brand span{display:flex;flex-direction:column;font-size:18px}.brand small{letter-spacing:1px}.top-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.top-actions button{font-size:12px}.volume{display:flex;gap:6px;align-items:center;color:var(--muted);font-size:12px}.volume input{width:76px;padding:0}#connection{color:#f3c77b;font-size:12px}#connection.ok,.green{color:#78deb3!important}#roomLabel{color:#d4b6e8;font-size:12px}.layout{display:grid;grid-template-columns:210px minmax(0,1fr) 290px;gap:14px;max-width:1800px;margin:16px auto;padding:0 14px;align-items:start}.panel{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:15px;box-shadow:0 5px 20px #0002}.sidebar{position:sticky;top:10px}.boss-list{display:grid;gap:6px;margin-top:13px}.boss-btn{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:#21364d;border-color:transparent;padding:8px}.boss-btn.active{background:#315471;border-color:#77b4e3}.boss-btn img{width:38px;height:38px;object-fit:contain;image-rendering:pixelated}.boss-btn strong,.boss-btn small{display:block}.foot{margin-top:18px;text-align:center;color:var(--pink)}.main,.right{display:grid;gap:14px;min-width:0}.hero{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.boss-info{display:flex;align-items:center;gap:15px}.boss-info img{width:78px;height:78px;object-fit:contain;image-rendering:pixelated}.boss-info h2{font-size:25px}.range{display:flex;align-items:center;gap:7px;flex-wrap:wrap;color:var(--muted)}.range input{width:66px}.heading{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:12px}.heading p{color:var(--muted);font-size:12px}.legend{font-size:11px;color:var(--muted)}.blue{color:#81c7f6}.grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px}.channel{padding:8px 2px;min-height:59px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;background:#273b53}.channel .ch{font-weight:700;font-size:12px}.channel .count{font-size:10px;color:#b8cbe0;white-space:nowrap}.channel.running{background:#1b5367;border-color:#337f9a}.channel.ready{background:#305d4d;border-color:#45976d}.channel.waiting{box-shadow:inset 0 0 0 1px #d5ae6c}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:12px}.stats>div{background:#263c54;border-radius:8px;padding:10px 5px;text-align:center;color:var(--muted);font-size:11px}.stats strong{display:block;font-size:23px;color:white}.right h3{display:flex;justify-content:space-between;align-items:center}.scroll-list{margin-top:10px;display:grid;gap:7px;max-height:180px;overflow:auto}.logs{max-height:310px}.log,.user{background:#0e1d2f;border-radius:7px;padding:9px;font-size:12px}.log small{display:block}.right p{margin-top:8px;color:var(--muted);font-size:12px}.track-group{margin-top:9px}.track-group h4{margin:8px 0;color:var(--muted)}.track-row{display:flex;gap:8px;align-items:center;background:#101e30;border:1px solid #2c4158;border-radius:8px;padding:7px;margin-bottom:6px}.track-row img{width:30px;height:30px;object-fit:contain;image-rendering:pixelated}.track-meta{flex:1;min-width:0}.track-meta small{display:block}.track-time{font-weight:bold;color:#83d8f4;font-variant-numeric:tabular-nums}.kill{background:#8c343e;border-color:#aa4b56}.wait{background:#285a91;border-color:#367db7}.track-row button{padding:5px 8px;font-size:12px}.empty{color:var(--muted);padding:16px;text-align:center}dialog{background:#1c2c43;color:var(--text);border:1px solid #4a6581;border-radius:14px;width:min(420px,95vw);padding:22px;box-shadow:0 15px 50px #0009}dialog::backdrop{background:#020912c9}dialog form{display:grid;gap:12px}dialog label{display:grid;gap:4px}dialog p{color:var(--muted);font-size:12px}.dialog-actions{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap}.primary{background:#376d99}.secondary{background:#283e55}.error{color:#ff9c9c!important}.time-fields{display:flex;align-items:end;gap:12px}.time-fields input{width:82px;font-size:19px}.time-fields span{padding-bottom:9px}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#375c79;padding:10px 18px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:100}.toast.show{opacity:1}.pip-body{background:#101c2c}.pip-root{padding:10px}.pip-header{font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:10px}.pip-bosses{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin-bottom:9px}.pip-bosses button{padding:2px;background:#263c53;border-radius:5px}.pip-bosses button.active{border-color:#81cbf8;background:#355a78}.pip-bosses img{width:100%;height:28px;object-fit:contain;image-rendering:pixelated}.pip-grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px}.pip-grid button{padding:5px 0;font-size:10px;min-width:0;border-radius:4px;background:#2b4057}.pip-grid button.running{background:#1d596b}.pip-grid button.ready{background:#32634c}.pip-root .track-row{padding:4px;gap:4px}.pip-root .track-row img{width:24px;height:24px}.pip-root .track-row button{font-size:10px;padding:4px}.pip-root .track-meta small{font-size:10px}.pip-root .track-time{font-size:12px}.pip-root h4{margin:12px 0 5px}.pip-note{font-size:10px;color:#a6b9c9;margin-top:7px}@media(max-width:1150px){.layout{grid-template-columns:175px minmax(0,1fr)}.right{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:690px){.layout{grid-template-columns:1fr}.sidebar{position:static}.boss-list{grid-template-columns:repeat(2,minmax(0,1fr))}.right{grid-column:auto;grid-template-columns:1fr}.grid{grid-template-columns:repeat(5,minmax(0,1fr))}.top{padding:10px}.track-row{flex-wrap:wrap}}
+
+#captainLabel{color:#f1d08c;font-size:12px}.channels{min-height:470px}.right>.panel{min-width:0}.channel .count{font-variant-numeric:tabular-nums}.pip-root .track-group{max-height:230px;overflow:auto}
+
+
+/* ===== 三欄主介面延伸至視窗底部（不移動頂部導覽列） ===== */
+@media (min-width: 1151px) {
+  .layout {
+    min-height: calc(100dvh - 80px);
+    align-items: stretch;
+  }
+  .sidebar {
+    align-self: stretch;
+  }
+  .main {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .main > .channels {
+    flex: 1;
+  }
+  .right {
+    grid-template-rows: auto auto minmax(120px, 1fr) auto;
+    align-content: stretch;
+  }
+}
+
+
+/* ===== 放大野王名單與 60 頻道：桌面版 ===== */
+@media (min-width: 1151px) {
+  /* 左側稍微加寬，容納較大的圖示和名稱 */
+  .layout { grid-template-columns: 240px minmax(0, 1fr) 290px; }
+  .boss-list { gap: 9px; }
+  .boss-btn { min-height: 62px; padding: 8px 10px; gap: 12px; }
+  .boss-btn img { width: 48px; height: 48px; flex-shrink: 0; }
+  .boss-btn strong { font-size: 14px; }
+  .boss-btn small { font-size: 11px; }
+
+  /* 頻道維持十欄六列，增加高度與文字大小 */
+  .grid { gap: 8px; }
+  .channel { min-height: 78px; padding: 10px 3px; gap: 4px; }
+  .channel .ch { font-size: 14px; }
+  .channel .count { font-size: 12px; }
+}
+
+/* 中等螢幕：適度放大但保留閱讀空間 */
+@media (min-width: 691px) and (max-width: 1150px) {
+  .boss-btn { min-height: 57px; }
+  .boss-btn img { width: 42px; height: 42px; }
+  .channel { min-height: 68px; }
+}
+
+/* ===== 桌面版：六排頻道平均填滿控制台，最後一排貼近底部 ===== */
+@media (min-width: 1151px) {
+  .layout { min-height: calc(100dvh - 80px); }
+  .main { min-height: 0; }
+  .main > .channels {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .channels > .heading { flex: 0 0 auto; }
+  .channels > .grid {
+    flex: 1 1 auto;
+    min-height: 0;
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+    grid-template-rows: repeat(6, minmax(78px, 1fr));
+    align-content: stretch;
+  }
+  .channels .channel { min-height: 78px; height: 100%; }
+}
+
+
+/* ===== 單頁滿版：不使用整頁滾輪（桌面） ===== */
+@media (min-width: 1151px) {
+  html, body { height: 100%; overflow: hidden; }
+  body { display: grid; grid-template-rows: auto minmax(0, 1fr); height: 100dvh; }
+  .top { min-height: 0; }
+  .layout {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    margin: 0 auto;
+    padding: 10px 14px 10px;
+    align-items: stretch;
+    overflow: hidden;
+    grid-template-columns: 240px minmax(0, 1fr) 290px;
+  }
+  .sidebar, .main, .right { min-height: 0; height: 100%; }
+  .sidebar {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 12px;
+  }
+  .sidebar > h3 { flex: 0 0 auto; }
+  .boss-list {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: grid;
+    grid-template-rows: repeat(10, minmax(0, 1fr));
+    gap: 6px;
+    margin-top: 9px;
+  }
+  .boss-btn {
+    min-height: 0;
+    height: 100%;
+    padding: 3px 8px;
+    gap: 8px;
+    overflow: hidden;
+  }
+  .boss-btn img { width: clamp(30px, 4.5vh, 48px); height: clamp(30px, 4.5vh, 48px); }
+  .boss-btn strong { font-size: 13px; }
+  .boss-btn small { font-size: 10px; }
+  .foot { flex: 0 0 auto; margin-top: 8px; }
+  .main { display: flex; flex-direction: column; gap: 10px; overflow: hidden; }
+  .main > .hero { flex: 0 0 auto; }
+  .main > .channels {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 12px;
+  }
+  .channels > .heading { flex: 0 0 auto; margin-bottom: 8px; }
+  .channels > .grid {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+    grid-template-rows: repeat(6, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .channels .channel {
+    height: 100%;
+    min-height: 0;
+    padding: 2px;
+    gap: 2px;
+  }
+  .right {
+    display: grid;
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+    gap: 10px;
+    overflow: hidden;
+  }
+  .right > .panel { min-height: 0; overflow: hidden; padding: 12px; }
+  .right .logs { max-height: none; height: calc(100% - 28px); overflow-y: auto; }
+  .right .scroll-list { overflow-y: auto; }
+}
+/* 螢幕高度較小時縮小固定內容，仍保留六排頻道 */
+@media (min-width: 1151px) and (max-height: 760px) {
+  .top { padding-top: 6px; padding-bottom: 6px; }
+  .layout { padding-top: 6px; padding-bottom: 6px; }
+  .sidebar, .main > .channels, .right > .panel { padding: 9px; }
+  .boss-list { gap: 3px; margin-top: 5px; }
+  .boss-btn { padding: 1px 6px; }
+  .boss-btn img { width: 30px; height: 30px; }
+  .main { gap: 7px; }
+  .channels > .grid { gap: 4px; }
+  .channels .channel .ch { font-size: 12px; }
+  .channels .channel .count { font-size: 10px; }
+  .right { gap: 7px; }
+}
+
+/* 新版狀態色與待命暱稱：主頁與子母畫面一致 */
+.channel.running,.pip-grid button.running{background:#1685a5;border:2px solid #65dcff;color:#fff}
+.channel.ready,.pip-grid button.ready{background:#159447;border:2px solid #67f39a;color:#fff}
+.channel.running .ch,.channel.running .count,.channel.ready .ch,.channel.ready .count{color:#fff;font-weight:700}
+.channel .standby-names{font-size:10px;color:#f5c8ff;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+.pip-grid button.running,.pip-grid button.ready{font-weight:700}
+.track-row .track-meta small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(min-width:1151px){.channels .channel{padding:2px 1px}.channel .standby-names{font-size:10px}}
+
+/* 主畫面即時倒數與出現中：僅內部捲動，維持桌面單頁版型 */
+.main-tracking-panel{display:flex;flex-direction:column;min-height:0}
+.main-tracking-panel h3{flex:0 0 auto;margin:0 0 8px}
+.main-tracking-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.main-tracking-scroll .track-group{max-height:none;overflow:visible;margin-bottom:9px}
+.main-tracking-scroll .track-row{gap:4px;padding:5px 1px;flex-wrap:wrap}
+.main-tracking-scroll .track-row img{width:24px;height:24px}
+.main-tracking-scroll .track-meta{min-width:70px;flex:1}
+.main-tracking-scroll .track-meta small{display:block;max-width:140px}
+.main-tracking-scroll .track-time{display:flex;flex-direction:column;align-items:flex-end;font-size:12px;font-variant-numeric:tabular-nums}
+.track-window{display:block;font-size:10px;color:#a8bed1;font-weight:400;white-space:nowrap}
+.main-tracking-scroll .track-row button{padding:4px 6px;font-size:11px}
+@media(min-width:1151px){.right{grid-template-rows:auto auto minmax(90px,0.7fr) minmax(140px,1.3fr)}.right .main-tracking-panel{overflow:hidden}}
+
+/* Display the last killer under each channel's countdown. */
+.channel .channel-killer{display:block;max-width:100%;font-size:10px;line-height:1.2;color:#fff4bf;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600;}
+.channel.neutral .channel-killer{display:none;}
+.pip-grid button{display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;}
+.pip-grid .pip-killer{display:block;max-width:100%;font-size:8px;line-height:1.1;color:#fff4bf;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+
+/* 2026-10: Brighter killer labels in main channels, PiP and tracking lists. */
+.channel .channel-killer, .channel.running .channel-killer, .channel.ready .channel-killer,
+.pip-grid .pip-killer, .track-row .track-killer {
+  color:#FFE66D !important; font-weight:800 !important;
+  text-shadow:0 0 4px rgba(255,230,109,.36);
+}
+.track-row .track-meta small .track-killer{color:#FFE66D !important}
+.track-row button.kill, .main-tracking-scroll button.kill, .pip-root button.kill{
+  background:#FF4D5A !important; border-color:#FF8990 !important;
+  color:#fff !important; font-weight:800 !important;
+}
+
+/* PiP compact horizontal tracking rows; main screen unchanged. */
+.pip-root .pip-compact-row{display:flex;align-items:center;gap:5px;padding:4px 5px;flex-wrap:nowrap;}
+.pip-root .pip-compact-row img{width:24px;height:24px;flex:none;}
+.pip-root .pip-compact-meta{min-width:0;flex:1;overflow:hidden;}
+.pip-root .pip-compact-head{display:flex;align-items:center;gap:5px;white-space:nowrap;min-width:0;font-size:11px;}
+.pip-root .pip-compact-head strong{color:#fff;flex:none;font-size:11px;}
+.pip-root .pip-compact-killer{color:#91d6ff;font-weight:700;overflow:hidden;text-overflow:ellipsis;max-width:90px;}
+.pip-root .pip-compact-window{color:#bcb0ed;font-size:10px;white-space:nowrap;}
+.pip-root .pip-compact-meta>small{display:block;color:#91a9bf;font-size:9px;}
+.pip-root .pip-compact-count{color:#85ddff;font-size:11px;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.pip-root .pip-compact-row button{flex:none;}
+
+/* 2026-10-22: full three-stage timer and legible names */
+.channel .channel-killer,.channel.running .channel-killer,.channel.ready .channel-killer,.channel.overdue .channel-killer{font-size:12px!important;font-weight:700!important;color:#FFE66D!important;line-height:1.15!important;text-shadow:0 1px 2px #142435;}
+.channel.overdue,.pip-grid button.overdue{background:#8F2430!important;border:2px solid #FF5964!important;color:#fff!important;}
+.channel.overdue .count{color:#FFB3B8!important;font-weight:800!important;}
+.pip-grid button.overdue{font-weight:700;}
+.track-row button.kill,.pip-root button.kill{background:#FF4D5A!important;border-color:#FF8590!important;color:#fff!important;font-weight:700!important;}
+.pip-root .pip-compact-row .pip-compact-killer{color:#91D6FF!important;}
+.pip-root .pip-compact-row .pip-compact-count{color:#85DDFF!important;}
+
+/* PiP only: highlight countdown rows in the final five minutes before earliest respawn. */
+.pip-root .pip-compact-row.pip-soon{
+ background:#38291e!important;
+ border:1px solid #d98b3d!important;
+ box-shadow:inset 3px 0 0 #ffb347;
+}
+.pip-root .pip-compact-row.pip-soon .pip-compact-count,
+.pip-root .pip-compact-row .pip-soon-label{
+ color:#ffb347!important;
+ font-weight:800!important;
+}
+.pip-root .pip-compact-row .pip-soon-label{font-size:10px;white-space:nowrap;flex:none;}
+.pip-root .pip-compact-row.pip-soon .pip-compact-window{color:#e6bd8a;}
+
+/* 子母畫面上方 60 頻道格子：永遠隱藏擊殺者暱稱；下方清單不受影響 */
+.pip-grid .channel-killer,
+.pip-grid .pip-killer,
+.pip-grid .killer,
+.pip-grid .killer-name { display:none !important; }
+
+/* 2026-10-23: PiP overdue visibility, stable scrolling and standby player IDs. */
+.pip-root .pip-compact-row.overdue{background:#59202c!important;border:1px solid #ff6877!important;box-shadow:inset 3px 0 0 #ff5964;}
+.pip-root .pip-compact-row.overdue .pip-compact-count{color:#ff7a87!important;font-weight:900!important;text-shadow:0 0 5px rgba(255,75,90,.35);}
+.pip-root .pip-compact-row.overdue .pip-compact-window{color:#ffc0c5!important;}
+.pip-root .pip-standby-id{display:inline;font-family:'Microsoft JhengHei',system-ui,sans-serif;font-size:13px;font-weight:800;color:#f5c8ff;line-height:1.45;text-shadow:0 1px 2px #080d1c;overflow-wrap:anywhere;white-space:normal;}
+.pip-root .pip-compact-meta>small{font-size:11px;line-height:1.45;white-space:normal;overflow:visible;text-overflow:clip;}
+.pip-root .pip-tracking{min-height:0;}
+.pip-root .pip-tracking>.track-group{max-height:230px;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-gutter:stable;}
+.pip-root .pip-row-list{display:block;}
+.pip-root .pip-compact-row{min-width:0;}
+.pip-root .pip-compact-meta{min-width:0;}
+.pip-root .pip-compact-meta>small .pip-standby-id{vertical-align:baseline;}
+
+/* Captain-only room member removal */
+.member-row{display:flex;align-items:center;justify-content:space-between;gap:8px;overflow:hidden}.member-row span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.member-kick{flex:none;background:#8c343e;border-color:#c55d68;color:#fff;font-weight:700;font-size:11px;padding:4px 8px}.member-kick:hover{background:#ae3d49}
+
+/* 僅新增左鍵操作選單；不更動原網站欄位、色彩與尺寸。 */
+.mouse-channel-menu{position:fixed;z-index:2147483000;display:flex;flex-direction:column;gap:6px;width:205px;padding:10px;background:#1c2c43;color:#e8f1fb;border:1px solid #4a6581;border-radius:11px;box-shadow:0 12px 28px #0009;font:12px/1.4 'Microsoft JhengHei',system-ui,sans-serif}
+.mouse-channel-menu-title{text-align:center;font-weight:800;padding:2px 0 5px}
+.mouse-channel-menu button{width:100%;padding:8px 6px;text-align:center;font-size:12px;font-weight:700;background:#2c4863;border:1px solid #42617c;color:#f2f8ff;border-radius:7px;cursor:pointer}
+.mouse-channel-menu button[data-mouse-action="standby"]{background:#2b6654;border-color:#4c977a}
+.mouse-channel-menu button[data-mouse-action="cancel"]{background:#293849;color:#c8d4e1}
+
+/* Guild kill statistics: isolated modal, does not affect existing layout */
+.stats-dialog{width:min(760px,calc(100vw - 24px));max-height:85vh;overflow:auto;background:#14263b;color:#eaf3ff;border:1px solid #3a5876;border-radius:14px;padding:0;box-shadow:0 20px 70px #0009}
+.stats-dialog::backdrop{background:#0009}.stats-dialog-inner{padding:20px}.stats-title{display:flex;align-items:center;justify-content:space-between;gap:12px}.stats-title h3{margin:0}.stats-subtitle{color:#9db5cd;font-size:12px}.stats-total{background:#223a53;border-radius:9px;padding:15px;margin:15px 0}.stats-total strong{font-size:27px;color:#f5d58c;margin-left:10px}.stats-columns{display:grid;grid-template-columns:1fr 1fr;gap:16px}.stats-columns section{min-width:0}.stats-columns h4{margin:8px 0 12px}.stats-entry{display:flex;justify-content:space-between;gap:12px;padding:9px 10px;margin:5px 0;background:#21364e;border-radius:7px}.stats-entry b{color:#86d9ff;white-space:nowrap}@media(max-width:560px){.stats-columns{grid-template-columns:1fr}}
+
+/* Per-boss guild statistics */
+.stats-filter{display:flex;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap}.stats-filter label{font-weight:700;color:#c9dbef}.stats-filter select{flex:1;min-width:210px;background:#223a53;color:#eef7ff;border:1px solid #54708b;border-radius:8px;padding:10px}.stats-summary-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stats-summary-grid .stats-total{margin:12px 0 4px}.stats-columns section h4{line-height:1.5}@media(max-width:560px){.stats-summary-grid{grid-template-columns:1fr}}
+
+/* 公會擊殺統計：單欄排行榜版面 */
+.stats-dialog{width:min(700px,calc(100vw - 24px))}
+.stats-filter{display:grid;grid-template-columns:1fr;gap:5px;margin-top:14px}
+.stats-filter label{font-size:12px;font-weight:600;color:#b9cfe3}
+.stats-filter select{width:100%;min-width:0;margin:0 0 8px;background:#14263b;border:1px solid #38546e}
+.stats-summary-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+.stats-summary-grid .stats-total{margin:0;padding:14px 12px;background:#223a53;min-width:0}
+.stats-summary-grid .stats-total>span{display:block;color:#afc4d7;font-size:12px}
+.stats-summary-grid .stats-total strong{display:inline-block;margin:0;font-size:28px;color:#f5ce78}
+.stats-summary-grid .stats-total:nth-child(2) strong{color:#85d8ff}
+.stats-summary-grid .stats-total small{margin-left:5px;color:#dbe7f4}
+.stats-ranking{margin-top:10px;padding:12px;background:#1b3048;border-radius:10px}
+.stats-ranking h4{margin:0 0 10px;font-size:14px}
+.stats-ranking .stats-entry{margin:5px 0;background:#263f59;padding:9px 10px}
+.stats-ranking .stats-entry b{font-weight:500}
+.stats-rank{display:inline-block;min-width:21px}
+.stats-reset-note{margin:10px 0 0;font-size:11px}
+@media(max-width:480px){.stats-summary-grid .stats-total strong{font-size:23px}.stats-dialog-inner{padding:13px}}
+
+/* 神聖祈禱：獨立浮動面板 */
+.holy-prayer-panel[hidden]{display:none!important}
+.holy-prayer-panel{position:fixed;z-index:110;top:68px;right:18px;width:min(358px,calc(100vw - 24px));background:#1e293d;border:1px solid #3c5a7a;border-radius:13px;padding:12px 15px 11px;color:#f2f6ff;box-shadow:0 16px 50px #0009;text-align:center}
+.holy-close{position:absolute;right:8px;top:7px;border:0;background:transparent;padding:2px 8px;font-size:20px}
+.holy-icon{display:block;margin:0 auto 5px;width:49px;height:48px;object-fit:contain;image-rendering:pixelated}
+.holy-name{font-size:16px;font-weight:600}
+.holy-clock{font-size:39px;line-height:1.4;font-weight:800;letter-spacing:.5px;color:#68a9ff;font-variant-numeric:tabular-nums}
+.holy-track{height:5px;background:#40516a;border-radius:9px;overflow:hidden;margin:0 0 7px}
+.holy-track>div{height:100%;background:#64a9f9;width:0%;transition:width .25s linear}
+.holy-bottom{display:flex;align-items:center;gap:6px;text-align:left;font-size:11px;color:#c2d1e2}
+.holy-bottom button{font-size:11px;padding:4px 7px;white-space:nowrap}
+.holy-bottom #prayerUser{margin-left:auto;color:#c79ee7;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-width:95px}
+.holy-status{font-size:11px;color:#afc2d7;margin-top:5px}
+.holy-prayer-panel.holy-warning{border-color:#e3a653;box-shadow:0 0 18px #e3a65333,0 16px 50px #0009}
+.holy-warning .holy-clock,.holy-warning .holy-status{color:#ffd180}
+@media(max-width:480px){.holy-prayer-panel{right:12px;top:60px}}
+
+/* 打王／練功雙模式切換 */
+.mode-switch{display:inline-flex;align-items:center;gap:3px;padding:3px;border:1px solid #3b5670;background:#0e1e30;border-radius:10px}
+.mode-switch button{border:0;border-radius:7px;padding:7px 11px;background:transparent;color:#a9c2d9;white-space:nowrap}
+.mode-switch button.mode-active{background:#3c79b9;color:#fff;box-shadow:inset 0 0 0 1px #65b9ff}
+#bossModeLayout[hidden],#trainingMode[hidden]{display:none!important}
+body.is-training{overflow:auto}
+body.is-training .top-actions> :not(.mode-switch){display:none!important}
+.training-mode{min-height:calc(100vh - 75px);display:flex;justify-content:center;align-items:center;padding:30px 14px;background:radial-gradient(ellipse at top,#19354a 0%,#0b1421 72%)}
+.training-card{width:min(460px,100%);background:#1e293d;border:1px solid #3b5878;border-radius:17px;padding:26px 25px;text-align:center;box-shadow:0 14px 50px #0006;color:#f1f6ff}
+.training-eyebrow{font-size:12px;letter-spacing:.7px;color:#a5c4dc;margin-bottom:18px}
+.training-icon{width:66px;height:66px;object-fit:contain;image-rendering:pixelated}
+.training-card h1{font-size:21px;margin:7px 0 3px}
+.training-time{font-size:70px;font-weight:800;line-height:1.25;color:#68a9ff;font-variant-numeric:tabular-nums}
+.training-track{height:7px;border-radius:9px;overflow:hidden;background:#42546c;margin:13px 0 12px}
+.training-track>div{height:100%;width:0%;background:#64a9f9;transition:width .25s linear}
+.training-status{color:#a7c5df;font-size:13px;margin:12px 0}
+.training-controls{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:17px 0}
+.training-controls button{padding:9px 13px;background:#2b4a68;border:1px solid #507394;border-radius:8px;color:#fff}
+.training-controls #prayerStart{background:#3476b1}
+.training-volume{display:flex;align-items:center;gap:12px;background:#263a52;padding:12px;border-radius:10px}
+.training-volume label{white-space:nowrap;font-size:12px}
+.training-volume input{flex:1;min-width:0;accent-color:#6daeff}
+.training-volume output{min-width:37px;text-align:right;font-size:12px;color:#9bd4ff}
+.training-help{font-size:12px;color:#a8bbd0;margin:17px 0 5px}
+.training-user{font-size:12px;color:#bd9bdf;margin:4px 0 0}
+.training-warning .training-time,.training-warning .training-status{color:#ffd17d}
+.training-warning .training-card{border-color:#d9a052}
+@media(max-width:480px){.training-card{padding:20px 14px}.training-time{font-size:58px}.training-volume{gap:7px}}
+
+/* 戰利品：只使用新選擇器，不變更既有版面、頻道色彩與大小。 */
+.loot-heading{display:flex;align-items:center;justify-content:space-between;gap:5px;min-width:0}
+.loot-heading>span{min-width:0}
+.loot-launch{padding:4px 8px;font-size:11px;line-height:1.4;font-weight:700;white-space:nowrap;background:#294459;border:1px solid #9b8657;color:#ffe3a0;border-radius:6px;flex:none}
+.loot-launch span{display:inline-block;margin-left:3px;color:#fff;font-variant-numeric:tabular-nums}
+.loot-dialog:not([open]){display:none}
+.loot-dialog{width:min(490px,calc(100vw - 20px));height:min(660px,calc(100dvh - 20px));max-height:calc(100dvh - 20px);padding:0;overflow:hidden;border:1px solid #47657c;background:#152537;border-radius:12px;box-shadow:0 18px 55px #000b}
+.loot-dialog::backdrop{background:#070e1bbd}
+.loot-sheet{display:flex;flex-direction:column;gap:10px;height:100%;min-height:0;padding:14px;text-align:left}
+.loot-title{display:flex;align-items:center;gap:10px;flex:none}
+.loot-title>img{height:40px;width:40px;object-fit:contain;image-rendering:pixelated;background:#21394f;border-radius:8px;padding:4px}
+.loot-title>div{flex:1;min-width:0}
+.loot-title h3{font-size:16px;line-height:1.4;color:#ffdfa0}
+.loot-title small{color:#a7becf}
+.loot-close{font-size:17px;line-height:1;padding:7px 9px;background:transparent;border-color:#47657c}
+.loot-summary{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;background:#20384d;border:1px solid #36546d;border-radius:8px;color:#cadceb;font-size:12px;flex:none}
+.loot-summary strong{color:#ffda86;font-size:18px;font-variant-numeric:tabular-nums}
+.loot-filter{padding:5px 8px;font-size:12px;white-space:nowrap}
+.loot-filter[aria-pressed="true"]{background:#336758;border-color:#6ac5a2;color:#d1ffea}
+.loot-search{width:100%;flex:none;font-size:13px;padding:8px 10px;border-color:#53728a}
+.loot-list{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-gutter:stable;padding-right:3px}
+.loot-category{color:#a8c2d9;font-size:11px;font-weight:700;margin:9px 0 5px}
+.loot-category:first-child{margin-top:0}
+.loot-row{display:flex;align-items:center;gap:8px;padding:6px 8px;margin:3px 0;min-height:39px;border:1px solid #304b64;border-radius:7px;background:#1d3045}
+.loot-row.has-loot{border-color:#a58a52;background:#293b44}
+.loot-row[hidden],.loot-category[hidden],.loot-empty[hidden]{display:none!important}
+.loot-icon{width:30px;height:30px;display:grid;place-items:center;flex:none;background:#142437;border-radius:5px}
+.loot-icon img{max-width:28px;max-height:28px;object-fit:contain;image-rendering:pixelated}
+.loot-name{font-size:12px;font-weight:500;color:#f0f5fa;flex:1;min-width:0;overflow-wrap:anywhere}
+.loot-quantity{display:flex;gap:4px;align-items:center;flex:none}
+.loot-quantity button{width:28px;height:28px;padding:0;display:grid;place-items:center;font-size:17px;font-weight:700;line-height:1;border-radius:7px;background:#263e54}
+.loot-quantity button[data-loot-delta="1"]{background:#3b4242;border-color:#caac69;color:#ffe1a0}
+.loot-quantity output{min-width:26px;text-align:center;color:#b8cbe0;font-weight:700;font-size:13px;font-variant-numeric:tabular-nums}
+.loot-row.has-loot output{color:#ffe298}
+.loot-empty{padding:24px 8px;text-align:center;color:#a8c2d9}
+.loot-dialog .loot-message{min-height:18px;flex:none;color:#a8c2d9;font-size:11px;margin:0}
+@media(max-width:360px){.loot-sheet{padding:9px;gap:7px}.loot-row{gap:5px;padding:5px}.loot-name{font-size:11px}.loot-quantity button{width:25px;height:25px}}

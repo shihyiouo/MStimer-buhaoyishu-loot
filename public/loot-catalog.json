@@ -1,0 +1,378 @@
+{
+  "eliza": [
+    {
+      "id": "item-01",
+      "name": "紅扣帶帽",
+      "category": "裝備",
+      "image": "/loot/eliza/item-01.png"
+    },
+    {
+      "id": "item-02",
+      "name": "黑色綢緞帽",
+      "category": "裝備",
+      "image": "/loot/eliza/item-02.png"
+    },
+    {
+      "id": "item-03",
+      "name": "黑色昂斯頭盔",
+      "category": "裝備",
+      "image": "/loot/eliza/item-03.png"
+    },
+    {
+      "id": "item-04",
+      "name": "黑色格萊西頭盔",
+      "category": "裝備",
+      "image": "/loot/eliza/item-04.png"
+    },
+    {
+      "id": "item-05",
+      "name": "紅色勇者頭巾",
+      "category": "裝備",
+      "image": "/loot/eliza/item-05.png"
+    },
+    {
+      "id": "item-06",
+      "name": "黑色崇高服",
+      "category": "裝備",
+      "image": "/loot/eliza/item-06.png"
+    },
+    {
+      "id": "item-07",
+      "name": "紫扣帶護甲（A）",
+      "category": "裝備",
+      "image": "/loot/eliza/item-07.png"
+    },
+    {
+      "id": "item-08",
+      "name": "紫扣帶護甲（B）",
+      "category": "裝備",
+      "image": "/loot/eliza/item-07.png"
+    },
+    {
+      "id": "item-09",
+      "name": "黑貴族鎧甲",
+      "category": "裝備",
+      "image": "/loot/eliza/item-08.png"
+    },
+    {
+      "id": "item-10",
+      "name": "黑色昂斯",
+      "category": "裝備",
+      "image": "/loot/eliza/item-09.png"
+    },
+    {
+      "id": "item-11",
+      "name": "黑綢緞長袍（A）",
+      "category": "裝備",
+      "image": "/loot/eliza/item-10.png"
+    },
+    {
+      "id": "item-12",
+      "name": "黑色高麗貴婦袍",
+      "category": "裝備",
+      "image": "/loot/eliza/item-11.png"
+    },
+    {
+      "id": "item-13",
+      "name": "黑綢緞長袍（B）",
+      "category": "裝備",
+      "image": "/loot/eliza/item-10.png"
+    },
+    {
+      "id": "item-14",
+      "name": "白色馬其尼套裝",
+      "category": "裝備",
+      "image": "/loot/eliza/item-12.png"
+    },
+    {
+      "id": "item-15",
+      "name": "紫扣帶靴",
+      "category": "裝備",
+      "image": "/loot/eliza/item-13.png"
+    },
+    {
+      "id": "item-16",
+      "name": "銀鱗甲靴",
+      "category": "裝備",
+      "image": "/loot/eliza/item-14.png"
+    },
+    {
+      "id": "item-17",
+      "name": "黑色昂斯鞋",
+      "category": "裝備",
+      "image": "/loot/eliza/item-15.png"
+    },
+    {
+      "id": "item-18",
+      "name": "黑色艾倫鞋",
+      "category": "裝備",
+      "image": "/loot/eliza/item-16.png"
+    },
+    {
+      "id": "item-19",
+      "name": "黑色馬金斯靴",
+      "category": "裝備",
+      "image": "/loot/eliza/item-17.png"
+    },
+    {
+      "id": "item-20",
+      "name": "黑色亞達夫手套",
+      "category": "裝備",
+      "image": "/loot/eliza/item-18.png"
+    },
+    {
+      "id": "item-21",
+      "name": "黑色費洛奇拳頭",
+      "category": "裝備",
+      "image": "/loot/eliza/item-19.png"
+    },
+    {
+      "id": "item-22",
+      "name": "黑色貴族手套",
+      "category": "裝備",
+      "image": "/loot/eliza/item-20.png"
+    },
+    {
+      "id": "item-23",
+      "name": "黑色米斯特手套",
+      "category": "裝備",
+      "image": "/loot/eliza/item-21.png"
+    },
+    {
+      "id": "item-24",
+      "name": "紅色馬蒂爾手套",
+      "category": "裝備",
+      "image": "/loot/eliza/item-22.png"
+    },
+    {
+      "id": "item-25",
+      "name": "頭盔防禦卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/eliza/item-23.png"
+    },
+    {
+      "id": "item-26",
+      "name": "頭盔防禦卷軸10%",
+      "category": "卷軸",
+      "image": "/loot/eliza/item-24.png"
+    },
+    {
+      "id": "item-27",
+      "name": "耳環智力卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/eliza/item-23.png"
+    },
+    {
+      "id": "item-28",
+      "name": "耳環智力卷軸10%",
+      "category": "卷軸",
+      "image": "/loot/eliza/item-24.png"
+    },
+    {
+      "id": "item-29",
+      "name": "上衣防禦卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/eliza/item-23.png"
+    },
+    {
+      "id": "item-30",
+      "name": "鞋子速度卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/eliza/item-23.png"
+    },
+    {
+      "id": "item-31",
+      "name": "披風生命卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/eliza/item-23.png"
+    },
+    {
+      "id": "item-32",
+      "name": "披風敏捷卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/eliza/item-23.png"
+    },
+    {
+      "id": "item-33",
+      "name": "披風敏捷卷軸10%",
+      "category": "卷軸",
+      "image": "/loot/eliza/item-24.png"
+    },
+    {
+      "id": "item-34",
+      "name": "短劍攻擊卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/eliza/item-23.png"
+    },
+    {
+      "id": "item-35",
+      "name": "短杖魔力卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/eliza/item-23.png"
+    },
+    {
+      "id": "item-36",
+      "name": "槍攻擊卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/eliza/item-23.png"
+    },
+    {
+      "id": "item-37",
+      "name": "槍攻擊卷軸10%",
+      "category": "卷軸",
+      "image": "/loot/eliza/item-24.png"
+    },
+    {
+      "id": "item-38",
+      "name": "矛攻擊卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/eliza/item-23.png"
+    },
+    {
+      "id": "item-39",
+      "name": "矛攻擊卷軸10%",
+      "category": "卷軸",
+      "image": "/loot/eliza/item-24.png"
+    }
+  ],
+  "zmm": [
+    {
+      "id": "item-01",
+      "name": "梅花耳環",
+      "category": "裝備",
+      "image": "/loot/zmm/item-01.png"
+    },
+    {
+      "id": "item-02",
+      "name": "古老銀盾",
+      "category": "裝備",
+      "image": "/loot/zmm/item-02.png"
+    },
+    {
+      "id": "item-03",
+      "name": "黑鬥士披風",
+      "category": "裝備",
+      "image": "/loot/zmm/item-03.png"
+    },
+    {
+      "id": "item-04",
+      "name": "日之鏢",
+      "category": "其他",
+      "image": "/loot/zmm/item-04.png"
+    },
+    {
+      "id": "item-05",
+      "name": "寒冰膠囊",
+      "category": "其他",
+      "image": "/loot/zmm/item-05.png"
+    },
+    {
+      "id": "item-06",
+      "name": "單手劍攻擊卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    },
+    {
+      "id": "item-07",
+      "name": "單手斧攻擊卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    },
+    {
+      "id": "item-08",
+      "name": "單手棍攻擊卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    },
+    {
+      "id": "item-09",
+      "name": "短劍攻擊卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    },
+    {
+      "id": "item-10",
+      "name": "短杖魔力卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    },
+    {
+      "id": "item-11",
+      "name": "長杖魔力卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    },
+    {
+      "id": "item-12",
+      "name": "雙手劍攻擊卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    },
+    {
+      "id": "item-13",
+      "name": "雙手斧攻擊卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    },
+    {
+      "id": "item-14",
+      "name": "雙手棍攻擊卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    },
+    {
+      "id": "item-15",
+      "name": "槍攻擊卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    },
+    {
+      "id": "item-16",
+      "name": "矛攻擊卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    },
+    {
+      "id": "item-17",
+      "name": "弓攻擊卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    },
+    {
+      "id": "item-18",
+      "name": "弩攻擊卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    },
+    {
+      "id": "item-19",
+      "name": "拳套攻擊卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    },
+    {
+      "id": "item-20",
+      "name": "指虎攻擊卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    },
+    {
+      "id": "item-21",
+      "name": "火槍攻擊卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    },
+    {
+      "id": "item-22",
+      "name": "寵物速度卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    },
+    {
+      "id": "item-23",
+      "name": "寵物跳躍力卷軸60%",
+      "category": "卷軸",
+      "image": "/loot/zmm/item-06.png"
+    }
+  ]
+}
